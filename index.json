@@ -1,6 +1,6 @@
 {
   "name": "皇帝影院海阔规则仓库",
-  "updated": "2026-11-26",
+  "updated": "2026-11-27",
   "rules": [
     {
       "title": "🔞4K.AI短剧",
@@ -352,6 +352,150 @@
       "group": "🔞 成人专区",
       "icon": "",
       "updated": "2026-11-26"
+    },
+    {
+      "title": "🔞18J.TV",
+      "file": "rules/18J.TV.json",
+      "version": 2,
+      "author": "zz",
+      "group": "视频",
+      "icon": "https://18pa.life/18link/18j/images/manggo.png",
+      "updated": "2026-11-27"
+    },
+    {
+      "title": "🔞5X社区",
+      "file": "rules/5X社区.json",
+      "version": 6,
+      "author": "海豚🐬",
+      "group": "成人视频",
+      "icon": "https://5xsq.com/favicon.ico",
+      "updated": "2026-11-27"
+    },
+    {
+      "title": "🔞777午夜影院",
+      "file": "rules/777午夜影院.json",
+      "version": 20261127,
+      "author": "海豚🐬",
+      "group": "成人视频",
+      "icon": "",
+      "updated": "2026-11-27"
+    },
+    {
+      "title": "🔞91Porn",
+      "file": "rules/91Porn.json",
+      "version": 20261127,
+      "author": "海豚🐬",
+      "group": "✨",
+      "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAACXBIWXMAAA7EAAAOxAGVKw4bAAACkklEQVQoz2MQEBQUEBTgFxQQgCAILQhFICaYBWbyARkMYGGgEL8gVA6sRRDGFuQH8/ihygT4GUAESEgIyJUUFk5SVtlrZHbd3PqqmfVafWNTKSlZERF3WbkQeQUbaWkhoA1QawUEHGVl95iY3/IJWhiX0BIX35WcsjEw9LCp5Skz6we+gdf9Au9aOzhIyzAA1QsLCWaqqN6xd1keENTg5LzG3OaMpe1BO+fO2Lgz7j5PHVwnRERVx8autXUsUFFjANqSoar60MWr0y9wuYXNSVPLek3tEAXFKToGl+OSN8Ym3Da3uW5huzgs8rCTe5ySMoOFlPQTB7fm4NA1ppYr9Y31JSQg3q1W19wTFrnQx3+qtu4MHf2NMQkHPHxSlVUYZujobQ4IqTExPWBkriQmBglPIUGhhfpGE90811rY5KioAfXM9vDeZ+sUC7ThkIlFpZvHIXObCk0tDTExHXEJNxm5Bg3tqzYO2ZbWp82sTaUkgTb02Tnus7ANU1BkWKRr2GdhNcnV/aa962kr+/O2TjddPE+GRm5x8yzXNVivbyIhJLxE36jW3OqMmY2jjCyDk4zsTTPbOGOTCFPzFD39RH2DeFOzPkeXUE2tvQZmCYrKwBDfbmSWZWz6yNxWVUwMFEo5qmrnTKwOGpodMjQ7bmT+2tJ+voV1kpLKASMzRRFRIUGBsyZWoeoaDy1s5UREGCDJAKjVVVYWiIrVNW46uPrpG+zRN0lQVAJKiQgKnjIyT5KWu2dirQm0QRABQGllipZuk6ZusrTcZgMTaRERSOILlJPfY2jWpaktLCiErAGkpVhV7YCu8WkDM2CAgEX4wSlYCJx6QAQDkmKQlKSwSLyiUqyCooiQkAA0kQrA0zeQBgBUB7J4wf7jyAAAAABJRU5ErkJggg==",
+      "updated": "2026-11-27"
+    },
+    {
+      "title": "🔞91porn",
+      "file": "rules/91porn.json",
+      "version": 15,
+      "author": "慕斯",
+      "group": "",
+      "icon": "",
+      "updated": "2026-11-27"
+    },
+    {
+      "title": "🔞91热爆",
+      "file": "rules/91热爆.json",
+      "version": 20261127,
+      "author": "海豚🐬",
+      "group": "成人视频",
+      "icon": "https://rb.jnyk08.icu/images/logo.png",
+      "updated": "2026-11-27"
+    },
+    {
+      "title": "🔞91爱视频",
+      "file": "rules/91爱视频.json",
+      "version": 20261127,
+      "author": "海豚🐬",
+      "group": "成人视频",
+      "icon": "",
+      "updated": "2026-11-27"
+    },
+    {
+      "title": "🔞91网址(关梯)",
+      "file": "rules/91网址.json",
+      "version": 20261127,
+      "author": "海豚🐬",
+      "group": "成人视频",
+      "icon": "https://91wz4.life/favicon.ico",
+      "updated": "2026-11-27"
+    },
+    {
+      "title": "🔞AVE影片",
+      "file": "rules/AVE影片.json",
+      "version": 20261127,
+      "author": "海豚🐬",
+      "group": "成人视频",
+      "icon": "https://avesns5.sbs/template/basic/asset/images/favicon.ico",
+      "updated": "2026-11-27"
+    },
+    {
+      "title": "🔞AV星球",
+      "file": "rules/AV星球.json",
+      "version": 20261127,
+      "author": "海豚🐬",
+      "group": "成人视频",
+      "icon": "https://xqxq15.cc/18link/haose/images/favicon.ico",
+      "updated": "2026-11-27"
+    },
+    {
+      "title": "🔞Chaturbate",
+      "file": "rules/Chaturbate.json",
+      "version": 20261127,
+      "author": "海豚🐬",
+      "group": "成人直播",
+      "icon": "https://www.chaturbate.lat/favicon.ico",
+      "updated": "2026-11-27"
+    },
+    {
+      "title": "🔞启蒙导湿",
+      "file": "rules/启蒙导湿.json",
+      "version": 20261127,
+      "author": "海豚🐬TG @hshsjk9",
+      "group": "成人视频",
+      "icon": "",
+      "updated": "2026-11-27"
+    },
+    {
+      "title": "咸鱼影视",
+      "file": "rules/咸鱼影视.json",
+      "version": 20261127,
+      "author": "海豚🐬TG @hshsjk9",
+      "group": "影视",
+      "icon": "",
+      "updated": "2026-11-27"
+    },
+    {
+      "title": "巨婴云播",
+      "file": "rules/巨婴云播.json",
+      "version": "20261127",
+      "author": "海豚🐬",
+      "group": "成人视频",
+      "icon": "https://imguiu.clawstatic.com:59802/static/logo/jy_logo.png",
+      "updated": "2026-11-27"
+    },
+    {
+      "title": "🔞快活影院",
+      "file": "rules/快活影院.json",
+      "version": 20261127,
+      "author": "海豚🐬",
+      "group": "成人视频",
+      "icon": "",
+      "updated": "2026-11-27"
+    },
+    {
+      "title": "🔞星星视频",
+      "file": "rules/星星视频.json",
+      "version": 20261127,
+      "author": "海豚🐬",
+      "group": "成人视频",
+      "icon": "#fff7a97b",
+      "updated": "2026-11-27"
     }
   ]
 }
