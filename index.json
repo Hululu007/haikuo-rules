@@ -3,9 +3,333 @@
   "updated": "2026-11-26",
   "rules": [
     {
+      "title": "🔞4K.AI短剧",
+      "file": "rules/4K.AI短剧.json",
+      "version": 4,
+      "author": "皇帝影院",
+      "group": "🔞 成人专区",
+      "icon": "",
+      "updated": "2026-11-26"
+    },
+    {
+      "title": "🔞51X",
+      "file": "rules/51X.json",
+      "version": 3,
+      "author": "皇帝影院",
+      "group": "🔞 成人专区",
+      "icon": "",
+      "updated": "2026-11-26"
+    },
+    {
+      "title": "🔞69短剧",
+      "file": "rules/69短剧.json",
+      "version": 4,
+      "author": "皇帝影院",
+      "group": "🔞 成人专区",
+      "icon": "",
+      "updated": "2026-11-26"
+    },
+    {
+      "title": "🔞91成人短剧",
+      "file": "rules/91成人短剧.json",
+      "version": 4,
+      "author": "皇帝影院",
+      "group": "🔞 成人专区",
+      "icon": "",
+      "updated": "2026-11-26"
+    },
+    {
+      "title": "🔞91短剧",
+      "file": "rules/91短剧.json",
+      "version": 6,
+      "author": "皇帝影院",
+      "group": "🔞 成人专区",
+      "icon": "",
+      "updated": "2026-11-26"
+    },
+    {
+      "title": "🔞ABJAV",
+      "file": "rules/ABJAV.json",
+      "version": 3,
+      "author": "皇帝影院",
+      "group": "🔞 成人专区",
+      "icon": "",
+      "updated": "2026-11-26"
+    },
+    {
+      "title": "🔞AIHI",
+      "file": "rules/AIHI.json",
+      "version": 5,
+      "author": "皇帝影院",
+      "group": "🔞 成人专区",
+      "icon": "",
+      "updated": "2026-11-26"
+    },
+    {
+      "title": "🔞AI污短剧",
+      "file": "rules/AI污短剧.json",
+      "version": 5,
+      "author": "皇帝影院",
+      "group": "🔞 成人专区",
+      "icon": "",
+      "updated": "2026-11-26"
+    },
+    {
+      "title": "🔞AI短剧AV",
+      "file": "rules/AI短剧AV.json",
+      "version": 4,
+      "author": "皇帝影院",
+      "group": "🔞 成人专区",
+      "icon": "",
+      "updated": "2026-11-26"
+    },
+    {
+      "title": "🔞AI短剧网",
+      "file": "rules/AI短剧网.json",
+      "version": 4,
+      "author": "皇帝影院",
+      "group": "🔞 成人专区",
+      "icon": "",
+      "updated": "2026-11-26"
+    },
+    {
+      "title": "🔞AV Today",
+      "file": "rules/AV Today.json",
+      "version": 4,
+      "author": "皇帝影院",
+      "group": "🔞 成人专区",
+      "icon": "",
+      "updated": "2026-11-26"
+    },
+    {
+      "title": "🔞AVHWA",
+      "file": "rules/AVHWA.json",
+      "version": 4,
+      "author": "皇帝影院",
+      "group": "🔞 成人专区",
+      "icon": "",
+      "updated": "2026-11-26"
+    },
+    {
+      "title": "🔞AV研究院",
+      "file": "rules/AV研究院.json",
+      "version": 4,
+      "author": "皇帝影院",
+      "group": "🔞 成人专区",
+      "icon": "",
+      "updated": "2026-11-26"
+    },
+    {
+      "title": "🔞AiPorn",
+      "file": "rules/AiPorn.json",
+      "version": 5,
+      "author": "皇帝影院",
+      "group": "🔞 成人专区",
+      "icon": "",
+      "updated": "2026-11-26"
+    },
+    {
+      "title": "🔞Ai小视频",
+      "file": "rules/Ai小视频.json",
+      "version": 5,
+      "author": "皇帝影院",
+      "group": "🔞 成人专区",
+      "icon": "",
+      "updated": "2026-11-26"
+    },
+    {
+      "title": "🔞A色TV",
+      "file": "rules/A色TV.json",
+      "version": 3,
+      "author": "皇帝影院",
+      "group": "🔞 成人专区",
+      "icon": "",
+      "updated": "2026-11-26"
+    },
+    {
+      "title": "🔞HBook",
+      "file": "rules/HBook.json",
+      "version": 5,
+      "author": "皇帝影院",
+      "group": "🔞 成人专区",
+      "icon": "",
+      "updated": "2026-11-26"
+    },
+    {
+      "title": "🔞Javtiful",
+      "file": "rules/Javtiful.json",
+      "version": 5,
+      "author": "皇帝影院",
+      "group": "🔞 成人专区",
+      "icon": "",
+      "updated": "2026-11-26"
+    },
+    {
+      "title": "🔞Porn吃瓜网",
+      "file": "rules/Porn吃瓜网.json",
+      "version": 3,
+      "author": "皇帝影院",
+      "group": "🔞 成人专区",
+      "icon": "",
+      "updated": "2026-11-26"
+    },
+    {
+      "title": "🔞X红颜",
+      "file": "rules/X红颜.json",
+      "version": 4,
+      "author": "皇帝影院",
+      "group": "🔞 成人专区",
+      "icon": "",
+      "updated": "2026-11-26"
+    },
+    {
+      "title": "🔞中国X站",
+      "file": "rules/中国X站.json",
+      "version": 4,
+      "author": "皇帝影院",
+      "group": "🔞 成人专区",
+      "icon": "",
+      "updated": "2026-11-26"
+    },
+    {
+      "title": "🔞八度影院",
+      "file": "rules/八度影院.json",
+      "version": 3,
+      "author": "皇帝影院",
+      "group": "🔞 成人专区",
+      "icon": "",
+      "updated": "2026-11-26"
+    },
+    {
+      "title": "🔞妇愁者联盟",
+      "file": "rules/妇愁者联盟.json",
+      "version": 5,
+      "author": "皇帝影院",
+      "group": "🔞 成人专区",
+      "icon": "",
+      "updated": "2026-11-26"
+    },
+    {
+      "title": "🔞幻影AI",
+      "file": "rules/幻影AI.json",
+      "version": 3,
+      "author": "皇帝影院",
+      "group": "🔞 成人专区",
+      "icon": "",
+      "updated": "2026-11-26"
+    },
+    {
+      "title": "🔞FullEroticMovies(怀旧经典)",
+      "file": "rules/怀旧经典.json",
+      "version": 20261126,
+      "author": "海豚🐬TG @hshsjk9",
+      "group": "成人视频",
+      "icon": "https://www.fulleroticmovies.net/static/icons/favicon.ico",
+      "updated": "2026-11-26"
+    },
+    {
+      "title": "🔞新黄果短剧",
+      "file": "rules/新黄果短剧.json",
+      "version": 4,
+      "author": "皇帝影院",
+      "group": "🔞 成人专区",
+      "icon": "",
+      "updated": "2026-11-26"
+    },
+    {
+      "title": "🔞柚子短剧",
+      "file": "rules/柚子短剧.json",
+      "version": 4,
+      "author": "皇帝影院",
+      "group": "🔞 成人专区",
+      "icon": "",
+      "updated": "2026-11-26"
+    },
+    {
+      "title": "🔞看裤X",
+      "file": "rules/看裤X.json",
+      "version": 3,
+      "author": "皇帝影院",
+      "group": "🔞 成人专区",
+      "icon": "",
+      "updated": "2026-11-26"
+    },
+    {
+      "title": "🔞短剧one",
+      "file": "rules/短剧one.json",
+      "version": 3,
+      "author": "皇帝影院",
+      "group": "🔞 成人专区",
+      "icon": "",
+      "updated": "2026-11-26"
+    },
+    {
+      "title": "🔞短剧窝",
+      "file": "rules/短剧窝.json",
+      "version": 3,
+      "author": "皇帝影院",
+      "group": "🔞 成人专区",
+      "icon": "",
+      "updated": "2026-11-26"
+    },
+    {
+      "title": "🔞草榴视频",
+      "file": "rules/草榴视频.json",
+      "version": 3,
+      "author": "皇帝影院",
+      "group": "🔞 成人专区",
+      "icon": "",
+      "updated": "2026-11-26"
+    },
+    {
+      "title": "🔞金果短剧",
+      "file": "rules/金果短剧.json",
+      "version": 3,
+      "author": "皇帝影院",
+      "group": "🔞 成人专区",
+      "icon": "",
+      "updated": "2026-11-26"
+    },
+    {
+      "title": "🔞鉴黄师",
+      "file": "rules/鉴黄师.json",
+      "version": 17,
+      "author": "皇帝影院",
+      "group": "🔞 成人专区",
+      "icon": "",
+      "updated": "2026-11-26"
+    },
+    {
+      "title": "🔞顶级AI色库",
+      "file": "rules/顶级AI色库.json",
+      "version": 5,
+      "author": "皇帝影院",
+      "group": "🔞 成人专区",
+      "icon": "",
+      "updated": "2026-11-26"
+    },
+    {
+      "title": "🔞黄果短剧",
+      "file": "rules/黄果短剧.json",
+      "version": 6,
+      "author": "皇帝影院",
+      "group": "🔞 成人专区",
+      "icon": "",
+      "updated": "2026-11-26"
+    },
+    {
+      "title": "🔞黑桃短剧",
+      "file": "rules/黑桃短剧.json",
+      "version": 3,
+      "author": "皇帝影院",
+      "group": "🔞 成人专区",
+      "icon": "",
+      "updated": "2026-11-26"
+    },
+    {
       "title": "𝐓𝐧𝐚𝐟𝐥𝐢𝐱",
       "file": "rules/𝐓𝐧𝐚𝐟𝐥𝐢𝐱.json",
-      "version": 1,
+      "version": 2,
       "author": "皇帝影院",
       "group": "🔞 成人专区",
       "icon": "",
@@ -24,330 +348,6 @@
       "title": "𝐘𝐨𝐮𝐏𝐨𝐫𝐧",
       "file": "rules/𝐘𝐨𝐮𝐏𝐨𝐫𝐧.json",
       "version": "1",
-      "author": "皇帝影院",
-      "group": "🔞 成人专区",
-      "icon": "",
-      "updated": "2026-11-26"
-    },
-    {
-      "title": "🔞4K.AI短剧",
-      "file": "rules/4K.AI短剧.json",
-      "version": 3,
-      "author": "皇帝影院",
-      "group": "🔞 成人专区",
-      "icon": "",
-      "updated": "2026-11-26"
-    },
-    {
-      "title": "🔞51X",
-      "file": "rules/51X.json",
-      "version": 2,
-      "author": "皇帝影院",
-      "group": "🔞 成人专区",
-      "icon": "",
-      "updated": "2026-11-26"
-    },
-    {
-      "title": "🔞69短剧",
-      "file": "rules/69短剧.json",
-      "version": 3,
-      "author": "皇帝影院",
-      "group": "🔞 成人专区",
-      "icon": "",
-      "updated": "2026-11-26"
-    },
-    {
-      "title": "🔞91成人短剧",
-      "file": "rules/91成人短剧.json",
-      "version": 3,
-      "author": "皇帝影院",
-      "group": "🔞 成人专区",
-      "icon": "",
-      "updated": "2026-11-26"
-    },
-    {
-      "title": "🔞91短剧",
-      "file": "rules/91短剧.json",
-      "version": 5,
-      "author": "皇帝影院",
-      "group": "🔞 成人专区",
-      "icon": "",
-      "updated": "2026-11-26"
-    },
-    {
-      "title": "🔞ABJAV",
-      "file": "rules/ABJAV.json",
-      "version": 2,
-      "author": "皇帝影院",
-      "group": "🔞 成人专区",
-      "icon": "",
-      "updated": "2026-11-26"
-    },
-    {
-      "title": "🔞AIHI",
-      "file": "rules/AIHI.json",
-      "version": 4,
-      "author": "皇帝影院",
-      "group": "🔞 成人专区",
-      "icon": "",
-      "updated": "2026-11-26"
-    },
-    {
-      "title": "🔞AI污短剧",
-      "file": "rules/AI污短剧.json",
-      "version": 4,
-      "author": "皇帝影院",
-      "group": "🔞 成人专区",
-      "icon": "",
-      "updated": "2026-11-26"
-    },
-    {
-      "title": "🔞AI短剧AV",
-      "file": "rules/AI短剧AV.json",
-      "version": 3,
-      "author": "皇帝影院",
-      "group": "🔞 成人专区",
-      "icon": "",
-      "updated": "2026-11-26"
-    },
-    {
-      "title": "🔞AI短剧网",
-      "file": "rules/AI短剧网.json",
-      "version": 3,
-      "author": "皇帝影院",
-      "group": "🔞 成人专区",
-      "icon": "",
-      "updated": "2026-11-26"
-    },
-    {
-      "title": "🔞AV Today",
-      "file": "rules/AV Today.json",
-      "version": 3,
-      "author": "皇帝影院",
-      "group": "🔞 成人专区",
-      "icon": "",
-      "updated": "2026-11-26"
-    },
-    {
-      "title": "🔞AVHWA",
-      "file": "rules/AVHWA.json",
-      "version": 3,
-      "author": "皇帝影院",
-      "group": "🔞 成人专区",
-      "icon": "",
-      "updated": "2026-11-26"
-    },
-    {
-      "title": "🔞AV研究院",
-      "file": "rules/AV研究院.json",
-      "version": 3,
-      "author": "皇帝影院",
-      "group": "🔞 成人专区",
-      "icon": "",
-      "updated": "2026-11-26"
-    },
-    {
-      "title": "🔞AiPorn",
-      "file": "rules/AiPorn.json",
-      "version": 4,
-      "author": "皇帝影院",
-      "group": "🔞 成人专区",
-      "icon": "",
-      "updated": "2026-11-26"
-    },
-    {
-      "title": "🔞Ai小视频",
-      "file": "rules/Ai小视频.json",
-      "version": 4,
-      "author": "皇帝影院",
-      "group": "🔞 成人专区",
-      "icon": "",
-      "updated": "2026-11-26"
-    },
-    {
-      "title": "🔞A色TV",
-      "file": "rules/A色TV.json",
-      "version": 2,
-      "author": "皇帝影院",
-      "group": "🔞 成人专区",
-      "icon": "",
-      "updated": "2026-11-26"
-    },
-    {
-      "title": "🔞FullEroticMovies(怀旧经典)",
-      "file": "rules/怀旧经典.json",
-      "version": 20261126,
-      "author": "海豚🐬TG @hshsjk9",
-      "group": "成人视频",
-      "icon": "https://www.fulleroticmovies.net/static/icons/favicon.ico",
-      "updated": "2026-11-26"
-    },
-    {
-      "title": "🔞HBook",
-      "file": "rules/HBook.json",
-      "version": 4,
-      "author": "皇帝影院",
-      "group": "🔞 成人专区",
-      "icon": "",
-      "updated": "2026-11-26"
-    },
-    {
-      "title": "🔞Javtiful",
-      "file": "rules/Javtiful.json",
-      "version": 4,
-      "author": "皇帝影院",
-      "group": "🔞 成人专区",
-      "icon": "",
-      "updated": "2026-11-26"
-    },
-    {
-      "title": "🔞Porn吃瓜网",
-      "file": "rules/Porn吃瓜网.json",
-      "version": 2,
-      "author": "皇帝影院",
-      "group": "🔞 成人专区",
-      "icon": "",
-      "updated": "2026-11-26"
-    },
-    {
-      "title": "🔞X红颜",
-      "file": "rules/X红颜.json",
-      "version": 3,
-      "author": "皇帝影院",
-      "group": "🔞 成人专区",
-      "icon": "",
-      "updated": "2026-11-26"
-    },
-    {
-      "title": "🔞中国X站",
-      "file": "rules/中国X站.json",
-      "version": 3,
-      "author": "皇帝影院",
-      "group": "🔞 成人专区",
-      "icon": "",
-      "updated": "2026-11-26"
-    },
-    {
-      "title": "🔞八度影院",
-      "file": "rules/八度影院.json",
-      "version": 2,
-      "author": "皇帝影院",
-      "group": "🔞 成人专区",
-      "icon": "",
-      "updated": "2026-11-26"
-    },
-    {
-      "title": "🔞妇愁者联盟",
-      "file": "rules/妇愁者联盟.json",
-      "version": 4,
-      "author": "皇帝影院",
-      "group": "🔞 成人专区",
-      "icon": "",
-      "updated": "2026-11-26"
-    },
-    {
-      "title": "🔞幻影AI",
-      "file": "rules/幻影AI.json",
-      "version": 2,
-      "author": "皇帝影院",
-      "group": "🔞 成人专区",
-      "icon": "",
-      "updated": "2026-11-26"
-    },
-    {
-      "title": "🔞新黄果短剧",
-      "file": "rules/新黄果短剧.json",
-      "version": 3,
-      "author": "皇帝影院",
-      "group": "🔞 成人专区",
-      "icon": "",
-      "updated": "2026-11-26"
-    },
-    {
-      "title": "🔞柚子短剧",
-      "file": "rules/柚子短剧.json",
-      "version": 3,
-      "author": "皇帝影院",
-      "group": "🔞 成人专区",
-      "icon": "",
-      "updated": "2026-11-26"
-    },
-    {
-      "title": "🔞看裤X",
-      "file": "rules/看裤X.json",
-      "version": 2,
-      "author": "皇帝影院",
-      "group": "🔞 成人专区",
-      "icon": "",
-      "updated": "2026-11-26"
-    },
-    {
-      "title": "🔞短剧one",
-      "file": "rules/短剧one.json",
-      "version": 2,
-      "author": "皇帝影院",
-      "group": "🔞 成人专区",
-      "icon": "",
-      "updated": "2026-11-26"
-    },
-    {
-      "title": "🔞短剧窝",
-      "file": "rules/短剧窝.json",
-      "version": 2,
-      "author": "皇帝影院",
-      "group": "🔞 成人专区",
-      "icon": "",
-      "updated": "2026-11-26"
-    },
-    {
-      "title": "🔞草榴视频",
-      "file": "rules/草榴视频.json",
-      "version": 2,
-      "author": "皇帝影院",
-      "group": "🔞 成人专区",
-      "icon": "",
-      "updated": "2026-11-26"
-    },
-    {
-      "title": "🔞金果短剧",
-      "file": "rules/金果短剧.json",
-      "version": 3,
-      "author": "皇帝影院",
-      "group": "🔞 成人专区",
-      "icon": "",
-      "updated": "2026-11-26"
-    },
-    {
-      "title": "🔞鉴黄师",
-      "file": "rules/鉴黄师.json",
-      "version": 16,
-      "author": "皇帝影院",
-      "group": "🔞 成人专区",
-      "icon": "",
-      "updated": "2026-11-26"
-    },
-    {
-      "title": "🔞顶级AI色库",
-      "file": "rules/顶级AI色库.json",
-      "version": 4,
-      "author": "皇帝影院",
-      "group": "🔞 成人专区",
-      "icon": "",
-      "updated": "2026-11-26"
-    },
-    {
-      "title": "🔞黄果短剧",
-      "file": "rules/黄果短剧.json",
-      "version": 5,
-      "author": "皇帝影院",
-      "group": "🔞 成人专区",
-      "icon": "",
-      "updated": "2026-11-26"
-    },
-    {
-      "title": "🔞黑桃短剧",
-      "file": "rules/黑桃短剧.json",
-      "version": 3,
       "author": "皇帝影院",
       "group": "🔞 成人专区",
       "icon": "",
