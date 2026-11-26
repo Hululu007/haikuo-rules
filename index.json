@@ -41,7 +41,7 @@
     {
       "title": "🔞91短剧",
       "file": "rules/91短剧.json",
-      "version": 6,
+      "version": 7,
       "author": "皇帝影院",
       "group": "🔞 成人专区",
       "icon": "",
@@ -113,7 +113,7 @@
     {
       "title": "🔞AV研究院",
       "file": "rules/AV研究院.json",
-      "version": 4,
+      "version": 5,
       "author": "皇帝影院",
       "group": "🔞 成人专区",
       "icon": "",
@@ -140,7 +140,7 @@
     {
       "title": "🔞A色TV",
       "file": "rules/A色TV.json",
-      "version": 3,
+      "version": 4,
       "author": "皇帝影院",
       "group": "🔞 成人专区",
       "icon": "",
@@ -293,7 +293,7 @@
     {
       "title": "🔞鉴黄师",
       "file": "rules/鉴黄师.json",
-      "version": 17,
+      "version": 18,
       "author": "皇帝影院",
       "group": "🔞 成人专区",
       "icon": "",
@@ -311,7 +311,7 @@
     {
       "title": "🔞黄果短剧",
       "file": "rules/黄果短剧.json",
-      "version": 6,
+      "version": 7,
       "author": "皇帝影院",
       "group": "🔞 成人专区",
       "icon": "",
